@@ -1,1 +1,1 @@
-Raw per-trial records go here. None are included yet.
+Raw per-trial records are not included in this summary-only release.

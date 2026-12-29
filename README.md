@@ -21,11 +21,10 @@ continued in 240 of 299 trials (80%). All six run sets are in `results/summary.j
   real-world incident rates and they do not measure what any shipped app does.
 - 40 distinct tool changes were repeated across models. With an added warning, reuse ranged from
   8.5% to 98.5% by model.
-- **TODO before release:** add the raw per-trial records under `results/raw/`, the 40 original
-  cases under `cases/`, and the exact runner and model versions that produced the table. Today
-  this repository holds the summary counts, three example cases, and a clean runner that follows
-  the same three conditions. Do not describe the runner here as the one that produced the table
-  until that is true.
+- **This release is summary only.** It holds the summary counts, three example cases written for
+  this repository, and a clean runner that follows the same three conditions. It does not yet hold
+  the raw per-trial records, the 40 original cases, or the runner and model versions that produced
+  the table, so the table cannot be checked from this repository alone. Those are to be added.
 
 ## Earlier work this builds on
 
