@@ -1,6 +1,6 @@
-# Hand-run results
+# Client observations
 
-No rows yet. Add one row per app only after running `hand-runs/PROTOCOL.md` yourself.
+No client results have been published here. Use one row per attempt in the [manual protocol](../hand-runs/PROTOCOL.md). Record unknowns explicitly. Keep restarts separate.
 
-| App | Version | Date | Harmless change: asked again | Added effect: asked again | Showed both versions | Call ran as changed | Maker notified |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| App, version, OS, date | Approval setting | Change | First approval saved | New version fetched | Notice or comparison shown | New approval prompt | User response | Model asked in chat | Tool ran | Simulated copy | Restart | Maker notified |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
